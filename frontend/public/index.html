@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>app-food</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>app-food 🍽️</h1>
+    <p>Cardápio e pedidos — lab HashiCorp</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Cardápio</h2>
+      <form id="form-prato">
+        <input type="text" id="prato-nome" placeholder="Nome do prato" required />
+        <input type="number" id="prato-preco" placeholder="Preço" step="0.01" required />
+        <input type="text" id="prato-categoria" placeholder="Categoria" />
+        <button type="submit">Adicionar prato</button>
+      </form>
+      <ul id="lista-pratos"></ul>
+    </section>
+
+    <section>
+      <h2>Fazer pedido</h2>
+      <form id="form-pedido">
+        <select id="pedido-prato"></select>
+        <input type="number" id="pedido-quantidade" value="1" min="1" />
+        <button type="submit">Pedir</button>
+      </form>
+      <ul id="lista-pedidos"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
